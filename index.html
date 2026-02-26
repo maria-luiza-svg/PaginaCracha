@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de cadastro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yrsa:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+<header> 
+    <h1>Formulário Responsivo</h1>
+</header>
+
+<div class="container">
+
+    <!-- Título da seção -->
+    <div class="section-title">
+        <h2>Dados do colaborador</h2>
+    </div>
+
+    <!-- Linha que segura formulário + crachá -->
+    <div class="content-row">
+        
+        <!-- Formulário -->
+        <div id="register" class="tab-content active">
+            <form id="registerForm">
+                
+                <div class="form-group">
+                    <label for="regUsername"><h4>Nome completo:</h4></label>
+                    <input type="text" id="regUsername" required minlength="3" maxlength="20">
+                </div>
+                <div class="form-group">
+                    <label for="regCargo"><h4>Cargo:</h4></label>
+                    <input type="text" id="regCargo" required minlength="3" maxlength="20">
+                </div>
+                
+                <div class="form-group">
+                    <h5>Departamento:</h5>
+                    <select id="departamento" name="departamento">
+                        <option value="">Selecione seu departamento</option>
+                        <option value="Dev">Desenvolvimento</option>
+                        <option value="Dsg">Design</option>
+                        <option value="MKG">Marketing</option>
+                    </select>
+                </div>
+
+                <div id="formMessage" class="message" style="display: none;"></div>
+                
+                <button type="submit" class="btn btn-primary" id="finalizarBtn" disabled>
+                    Gerar crachá
+                </button>
+
+            </form>
+        </div>
+
+        <!-- Crachá -->
+        <div id="badgeDisplay" class="badge-container">
+            <div class="badge">
+                <div class="badge-header">
+                    <h3>CRACHÁ</h3>
+                </div>
+                <div class="badge-body">
+                    <div class="badge-field">
+                        <span class="badge-label">Nome:</span>
+                        <span id="displayNome" class="badge-value">---</span>
+                    </div>
+                    <div class="badge-field">
+                        <span class="badge-label">Cargo:</span>
+                        <span id="displayCargo" class="badge-value">---</span>
+                    </div>
+                    <div class="badge-field">
+                        <span class="badge-label">Departamento:</span>
+                        <span id="displayDepartamento" class="badge-value">---</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
